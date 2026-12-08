@@ -1,0 +1,70 @@
+{
+  "commit": "bb80e5c6a289d4fd046c986747aef6e1ca9c3fc3",
+  "dependencies": {
+    "ziran/json": {
+      "commit": "994e8342f483ac3f313eaa4a70afc0a5cf4a9c17",
+      "source": "sibling:json"
+    }
+  },
+  "dirty": false,
+  "entries": {
+    "reply": {
+      "api": {
+        "entry": -1,
+        "functions": 8,
+        "modules": [
+          {
+            "exports": [
+              {
+                "name": "mergeObject",
+                "type": "(arg0: { [key: string]: unknown; }, arg1: { [key: string]: unknown; }) => { [key: string]: unknown; }"
+              },
+              {
+                "name": "copyObject",
+                "type": "(arg0: { [key: string]: unknown; }) => { [key: string]: unknown; }"
+              },
+              {
+                "name": "isObject",
+                "type": "(arg0: unknown) => boolean"
+              }
+            ],
+            "id": "../json/json.ts"
+          },
+          {
+            "exports": [
+              {
+                "name": "revisionReply",
+                "type": "(arg0: string | void) => { \"revision\": string; \"status\": \"failed\" | \"ok\" | \"missing\" | \"unavailable\" | \"conflict\" | \"invalid\"; }"
+              },
+              {
+                "name": "reply",
+                "type": "(arg0: string | void) => { \"data\": unknown; \"status\": \"failed\" | \"ok\" | \"missing\" | \"unavailable\" | \"conflict\" | \"invalid\"; }"
+              },
+              {
+                "name": "replyStatus",
+                "type": "(arg0: unknown) => \"failed\" | \"ok\" | \"missing\" | \"unavailable\" | \"conflict\" | \"invalid\""
+              }
+            ],
+            "id": "reply.ts"
+          }
+        ],
+        "services": [],
+        "view": -1
+      },
+      "file": "reply.zx",
+      "interface": "reply.zx.d.ts",
+      "interface_sha256": "01972f787aa1c62357aff21942a5b8db20c636b917cb08d5b28aea3e57c82b26",
+      "kind": "library",
+      "sha256": "c5cbdb6c155582109bae8dc490aba32dce5f5a6ac8f1d061a1e51400af2583f5",
+      "source": "reply.ts"
+    }
+  },
+  "format": 1,
+  "name": "ziran/rpc",
+  "toolchain": {
+    "commit": "729d38c37d32d2508a46aa01551d04629ce0c31f",
+    "compiler_sha256": "9e5a987985393a644c3b7581817c11b4aa3708e283c6c0fe6d95170ae169230a",
+    "repository": "ziran/tao",
+    "ziran_sha256": "840363c61122ea2f83415205eb6d8d645bb4adc4c9b4e738528b6a0136156308"
+  }
+}
