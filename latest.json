@@ -1,8 +1,8 @@
 {
-  "commit": "c73d99982ae5d09015866c6a8b98548f0f1ab9b4",
+  "commit": "aa524f03ef9cbdfcf9735bb874556f4e6f627e6b",
   "dependencies": {
     "ziran/json": {
-      "commit": "3e41139b9023bd3c032ce1c0d1ea6e1ccb2f9c6f",
+      "commit": "1c684f56d21c74a8347a205b700d3b73624f48ac",
       "source": "sibling:json"
     }
   },
@@ -25,7 +25,7 @@
               },
               {
                 "name": "isObject",
-                "type": "(arg0: unknown) => boolean"
+                "type": "(arg0: unknown) => arg0 is { [key: string]: unknown; }"
               }
             ],
             "id": "../json/json.ts"
@@ -34,11 +34,11 @@
             "exports": [
               {
                 "name": "revisionReply",
-                "type": "(arg0: string | void) => { \"revision\": string; \"status\": \"failed\" | \"ok\" | \"missing\" | \"unavailable\" | \"conflict\" | \"invalid\"; }"
+                "type": "(arg0: string | undefined) => { \"revision\": string; \"status\": \"failed\" | \"ok\" | \"missing\" | \"unavailable\" | \"conflict\" | \"invalid\"; }"
               },
               {
                 "name": "reply",
-                "type": "(arg0: string | void) => { \"data\": unknown; \"status\": \"failed\" | \"ok\" | \"missing\" | \"unavailable\" | \"conflict\" | \"invalid\"; }"
+                "type": "(arg0: string | undefined) => { \"data\": unknown; \"status\": \"failed\" | \"ok\" | \"missing\" | \"unavailable\" | \"conflict\" | \"invalid\"; }"
               },
               {
                 "name": "replyStatus",
@@ -53,17 +53,17 @@
       },
       "file": "reply.zx",
       "interface": "reply.zx.d.ts",
-      "interface_sha256": "5e5de311806c04ef2aed6d991ea20dc2f69c818b8b2ebc043e3dc75a968fe368",
+      "interface_sha256": "98d139c16578c0a51edb956fffdaa27fe70a7cc07bb1d813dc92ae1d0dc75719",
       "kind": "library",
-      "sha256": "c5cbdb6c155582109bae8dc490aba32dce5f5a6ac8f1d061a1e51400af2583f5",
+      "sha256": "a5c5ee78d2654927f185b03f0ac4f4684df9dc4bb41801d94fd098d5213a2d5b",
       "source": "reply.ts"
     }
   },
   "format": 1,
   "name": "ziran/rpc",
   "toolchain": {
-    "commit": "39b6b8b54309910287eb9a9ae21ae36cfbe7ecb0",
-    "compiler_sha256": "8807df313b44eb0c10745836a459ab4c3150498c7eb6cc76f0befff30ca21866",
+    "commit": "62c1729ab6dea8c62a016c5e832598587e6605b0",
+    "compiler_sha256": "c76d86d2ce6106757d34e4fcce530e9e6c609cd65d0e76f847e9b61453833516",
     "repository": "ziran/tao",
     "ziran_sha256": "840363c61122ea2f83415205eb6d8d645bb4adc4c9b4e738528b6a0136156308"
   }
