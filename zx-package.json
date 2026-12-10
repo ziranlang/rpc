@@ -8,7 +8,7 @@
       "kind": "library"
     }
   },
-  "dependencies": {
-    "ziran/json": "latest"
+  "hosts": {
+    "native": "native.json"
   }
 }
