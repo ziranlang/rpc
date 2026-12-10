@@ -1,4 +1,4 @@
-import { native } from "ziran/host";
+import { native } from "ziran";
 
 export type Status =
   "failed" | "ok" | "missing" | "unavailable" | "conflict" | "invalid";
