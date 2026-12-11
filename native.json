@@ -1,4 +1,0 @@
-{
-  "register": "zx_rpc_reply_register",
-  "sources": ["native.c"]
-}
