@@ -1,11 +1,13 @@
 {
   "format": 1,
   "name": "ziran/rpc",
+  "license": "BSD-3-Clause",
   "description": "Read replies and status from remote calls.",
   "entries": {
     "reply": {
       "source": "reply.ts",
       "kind": "library"
     }
-  }
+  },
+  "assets": ["LICENSE"]
 }
